@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.669e0fe3.css",
-    "main.js": "/static/js/main.6fd1c010.js",
+    "main.css": "/static/css/main.03620f74.css",
+    "main.js": "/static/js/main.128b932e.js",
     "pdfmake.js": "/static/js/pdfmake.3bbdc6f7.chunk.js",
     "canvg.js": "/static/js/canvg.59642650.chunk.js",
     "xlsx.js": "/static/js/xlsx.6dc36f1f.chunk.js",
@@ -10,6 +10,7 @@
     "static/media/newtondavid.jpeg": "/static/media/newtondavid.dd9a9b1dcb4427372103.jpeg",
     "static/media/newcroft.jpeg": "/static/media/newcroft.3511e30dd2d93cb9d5e9.jpeg",
     "static/media/lbs.jpeg": "/static/media/lbs.7dbb1e341212b404afce.jpeg",
+    "static/media/pokemon-emerald-pro.ttf": "/static/media/pokemon-emerald-pro.47b6005ebaec1a214021.ttf",
     "static/media/che.jpeg": "/static/media/che.6674186dfcd831da9ea7.jpeg",
     "static/media/sparsematrix.png": "/static/media/sparsematrix.e95b29d6b3dc7bde8e81.png",
     "static/media/fractals.png": "/static/media/fractals.b309f896dd1d4efdb65d.png",
@@ -20,12 +21,11 @@
     "static/media/sentimentanalysis.png": "/static/media/sentimentanalysis.f3d3ab784899e0591bbf.png",
     "static/media/waterlogged.png": "/static/media/waterlogged.b70812fbf449c9fcd2ab.png",
     "static/media/screenprint.png": "/static/media/screenprint.6d36fa05fc422ce9a3e8.png",
-    "static/media/logo.svg": "/static/media/logo.2d27ead7c10f774c5306bcf3c257a728.svg",
     "static/media/switch.svg": "/static/media/switch.46f507965b2400e5120d314cfc30996f.svg",
+    "index.html": "/index.html",
     "static/media/108-wechat.svg": "/static/media/108-wechat.8be833609b58010034b558113f602a20.svg",
     "static/media/044-instagram.svg": "/static/media/044-instagram.e04ad37c2c2ccd3cda46f222c3151dd8.svg",
     "static/media/032-github.svg": "/static/media/032-github.1be3365dd94036a9b79144b0ab43ac4f.svg",
-    "index.html": "/index.html",
     "static/media/082-spotify.svg": "/static/media/082-spotify.5ee76bb0dad4c305d0d7b09e451ac3ed.svg",
     "static/media/social.svg": "/static/media/social.882a17e0a8708f2a2d83149738d9ccc4.svg",
     "static/media/096-twitter.svg": "/static/media/096-twitter.eb60e3f280ddfbf92e0691c48a03fa09.svg",
@@ -33,14 +33,14 @@
     "static/media/025-messenger.svg": "/static/media/025-messenger.b9ee067fcb6595728b9852d846352bac.svg",
     "static/media/cross.svg": "/static/media/cross.7e2a977d507c0074275fb080e7b610aa.svg",
     "static/media/hamburger.svg": "/static/media/hamburger.5181571974fa8c324ee81bf69f4af86f.svg",
-    "main.669e0fe3.css.map": "/static/css/main.669e0fe3.css.map",
-    "main.6fd1c010.js.map": "/static/js/main.6fd1c010.js.map",
+    "main.03620f74.css.map": "/static/css/main.03620f74.css.map",
+    "main.128b932e.js.map": "/static/js/main.128b932e.js.map",
     "pdfmake.3bbdc6f7.chunk.js.map": "/static/js/pdfmake.3bbdc6f7.chunk.js.map",
     "canvg.59642650.chunk.js.map": "/static/js/canvg.59642650.chunk.js.map",
     "xlsx.6dc36f1f.chunk.js.map": "/static/js/xlsx.6dc36f1f.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.669e0fe3.css",
-    "static/js/main.6fd1c010.js"
+    "static/css/main.03620f74.css",
+    "static/js/main.128b932e.js"
   ]
 }
